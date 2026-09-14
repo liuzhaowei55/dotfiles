@@ -11,24 +11,24 @@ if command -v brew &>/dev/null; then
     printf "\n====== brew upgrade ======\n"
     brew upgrade --yes
 
-    printf "\n====== brew cleanup ======\n"
-    brew cleanup
+    printf "\n====== brew cleanup --prune=all ======\n"
+    brew cleanup --prune=all
 fi
 
-if command -v composer &>/dev/null; then
-    printf "\n====== composer global update ======\n"
-    composer global update
-fi
+# if command -v composer &>/dev/null; then
+#     printf "\n====== composer global update ======\n"
+#     composer global update
+# fi
 
-if command -v corepack &>/dev/null; then
-    printf "\n====== corepack install --global pnpm@latest ======\n"
-    corepack enable pnpm && corepack install --global pnpm@latest
-fi
+# if command -v corepack &>/dev/null; then
+#     printf "\n====== corepack install --global pnpm@latest ======\n"
+#     corepack enable pnpm && corepack install --global pnpm@latest
+# fi
 
-if command -v npm &>/dev/null; then
-    printf "\n====== npm update -g ======\n"
-    npm update -g
-fi
+# if command -v npm &>/dev/null; then
+#     printf "\n====== npm update -g ======\n"
+#     npm update -g
+# fi
 
 if command -v pnpm &>/dev/null; then
     printf "\n====== pnpm update -g ======\n"
