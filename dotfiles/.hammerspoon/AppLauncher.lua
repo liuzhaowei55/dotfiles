@@ -1,6 +1,6 @@
 -- 打开 Toolbox JSON Editor
 hs.hotkey.bind({"ctrl", "alt", "shift"}, "J", function()
-    hs.urlevent.openURL("https://toolbox.fanfou.dev/json/json-editor")
+    hs.urlevent.openURL("https://toolbox.fanfou.dev/json")
 end)
 
 -- 打开 Rex
